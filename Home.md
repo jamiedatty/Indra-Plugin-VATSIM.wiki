@@ -10,4 +10,4 @@ Any questions please message me on discord `jd383838`
 
 For bug reports or features requests please create an issue.
 
-# This plugin was developed by the **Maghreb vACC**
+### This plugin was developed by the **Maghreb vACC**
