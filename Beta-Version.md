@@ -2,6 +2,10 @@
 
 ## Beta Version
 
+### bug reports:
+- Within Maghreb vACC - Use 'Ops suggestions' thread
+- Outside of Maghreb vACC - Make a issue using the bug report template
+
 The main difference between the Release and Beta versions as of version `1.0.4` is that the beta version has vacs support,
 
 in order for this to work the user must have vacs open with **remote control enabled**
