@@ -34,7 +34,7 @@ Currently (Version v1.0.4) some buttons do not work, a list is shown bellow:
 - ELW - Nothing
 - RTE - shows the Topsky route of the aircraft (Topsky **MUST** be loaded for this feature to work)
 - RBL / OBI - Nothing
-- DATBLK - Nothing as of now (planned change the Tag family)
+- DATBLK - Nothing as of now (planned change the Tag family) (says it does something but ignore it)
 - BRIGHT / F 3D - Nothing
 - QDM - Draw a QDM
 - SEP - Opens the Euroscope Seperate tool with VSEP
