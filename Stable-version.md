@@ -23,7 +23,7 @@ Currently (Version v0.1.4) some buttons do not work, a list is shown bellow:
 - RBL / OBI - Nothing
 - DATBLK - Nothing as of now (planned change the Tag family)
 - BRIGHT / F 3D - Nothing
-- QDM - Draw a SQM
+- QDM - Draw a QDM
 - SEP - Opens the Euroscope Seperate tool with VSEP
 - METEO - opens a pannel with your selected metars (Full metar)(Read from euroscope)
 - RBL ALM - Nothing
