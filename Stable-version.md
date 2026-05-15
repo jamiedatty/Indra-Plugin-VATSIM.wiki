@@ -4,7 +4,7 @@
 
 An example image is shown bellow with the usage of each button
 
-<img width="1500" height="200" alt="vINDRA" src="https://github.com/user-attachments/assets/50a8c4c0-f514-47c1-971e-cabb2ccd2a1a" />
+<img width="1919" height="856" alt="image" src="https://github.com/user-attachments/assets/fb6c2bf4-afca-4ba6-8c1d-c34950587c58" />
 
 Currently (Version v0.1.4) some buttons do not work, a list is shown bellow:
 
