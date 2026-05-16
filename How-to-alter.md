@@ -27,9 +27,9 @@ this defines the views each button will go to when they are clicked
 
 ### settings.json
 
-as of version `1.0.4` this should only be used with the version of the plugin in the beta branch
+as of version `0.1.4` this should only be used with the version of the plugin in the beta branch
 
-The use of this file as of version `1.0.4` is to determine the people who each connected position can 'quick call' though the vacs project
+The use of this file as of version `0.1.4` is to determine the people who each connected position can 'quick call' though the vacs project
 
 as example of the file is shown bellow
 
