@@ -2,6 +2,13 @@
 
 ## Beta Version
 
+---
+
+### Currently know bugs
+- Popout windows being partially illegable (Will change to black text)
+- 'CEN' Button not working
+- Unable to 'Answer' Incoming vacs calls 
+
 ### bug reports:
 - Within Maghreb vACC - Use 'Ops suggestions' thread
 - Outside of Maghreb vACC - Make a issue using the bug report template
