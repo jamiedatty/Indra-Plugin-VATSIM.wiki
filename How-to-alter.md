@@ -5,6 +5,8 @@ there are two files that are used to change some aspects of the plugin
 1. Indra_saved_views.json
 2. settings.json
 
+---
+
 ### Indra_saved_views.json:
 
 In order to get everything to work in the release version along side the DLL file, there should be a file called "indra_saved_views.json"
@@ -24,6 +26,8 @@ an example of which is shown bellow:
 ```
 
 this defines the views each button will go to when they are clicked 
+
+---
 
 ### settings.json
 
