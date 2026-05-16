@@ -1,4 +1,4 @@
-# It is very easy to alter the basics of the plugin for how your division needs 
+##  It is very easy to alter the basics of the plugin for how your division needs 
 
 there are two files that are used to change some aspects of the plugin
 
