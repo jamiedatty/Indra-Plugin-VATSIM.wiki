@@ -13,8 +13,8 @@ Currently (Version v0.1.4) some buttons do not work, a list is shown bellow:
 - FPL - opens the selected aircrafts Euroscope flightplan
 - CPDLC - Nothing
 - ABS AIR - Nothing
-- View 1 - Pans to View 1 defined in DATA Folder of GitHub
-- View 2 - Pans to View 2 defined in DATA Folder of GitHub
+- View 1 - Pans to View 1 defined in DATA Folder of the data GitHub repo
+- View 2 - Pans to View 2 defined in DATA Folder of the data GitHub repository
 - LM 0 - Nothing
 - RINGS - Nothing
 - AREAS - Lets the user turn on / off different visibility of things from the 'Display menu' within euroscope
@@ -39,5 +39,5 @@ Currently (Version v0.1.4) some buttons do not work, a list is shown bellow:
 - Arrows - pans the screen up/down/left/right
 - EXP + / - Zooms in / out
 - CEN - Centralises the screen to view 1
-- S - 8 - Pans to view S - 8 defined in DATA Folder in GitHub
+- S - 8 - Pans to view S - 8 defined in DATA Folder of the data GitHub repo
 - Messages - becasue the bar hides your euroscope messages it opens a popout where you can read, and reply to messages within euroscope 
